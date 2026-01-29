@@ -3,8 +3,6 @@
 MealLabApp is a JavaFX desktop application that allows users to search, view, and manage meal recipes using data from TheMealDB API.  
 It provides an intuitive graphical interface for browsing meals, viewing detailed recipes, saving favorites, and tracking cooked meals.
 
-
-
   Features
 
 -  Search meals by name  
@@ -15,7 +13,15 @@ It provides an intuitive graphical interface for browsing meals, viewing detaile
 -  Uses MealApiApp as the backend API service  
 -  Clean and user‑friendly JavaFX interface  
 
+Clone the required repositories
+MealLabApp depends on the backend project MealApiApp.  
+Both repositories must be cloned and imported into Eclipse.
 
+MealLabApp (UI Application) 
+https://github.com/galekosapo/MealApp.git 
+
+MealApiApp (Backend API Service)
+https://github.com/galekosapo/MealApiApp.git
 
   Project Structure
 src/main/java/gr.unipi.MealLabApp/
@@ -32,6 +38,7 @@ src/main/java/gr.unipi.MealLabApp/
     SystemInfo.java
 
 
+
  Technologies Used
 - Java 17+  
 - JavaFX  
@@ -41,19 +48,18 @@ src/main/java/gr.unipi.MealLabApp/
 - Custom MealApiApp backend  
 
 
- How to Run
+ How to Run the Application
 
-1. Clone the repository
-git clone https://github.com/galekosapo/MealApp.git (github.com in Bing)
-
-
-2. Import into Eclipse
-- File → Import  
-- Maven → Existing Maven Project  
+ Import both into Eclipse
+- File -> Import  
+- Maven -> Existing Maven Project  
 - Select the project folder  
-- Finish  
+- Finish
+  
+MealLabApp requires the MealApiApp project to be present in the same Eclipse workspace.
+Ensure both projects build successfully 
 
-3. Make sure JavaFX is configured
+Make sure JavaFX is configured
 If Eclipse asks for JavaFX modules, add: --module-path "path/to/javafx/lib" --add-modules javafx.controls,javafx.fxml
 
 4. How to Run the Application
@@ -70,18 +76,6 @@ This will start the JavaFX application with the correct module‑path and JavaFX
 Run from terminal (alternative)
 If you prefer running it manually:
 mvn clean javafx:run
-
-##  Dependency: MealApiApp
-
-MealLabApp requires the MealApiApp project to be present in the same Eclipse workspace.
-
-Steps:
-
-1. Clone MealApiApp  
-2. Import it as a Maven project  
-3. Ensure both projects build successfully  
-
-MealLabApp uses MealApiApp internally to fetch meal data from TheMealDB.
 
 
 ##  Local Storage
